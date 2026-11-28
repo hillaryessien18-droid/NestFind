@@ -1,5 +1,11 @@
 # NestFind
 
+[![CI](https://github.com/hillaryessien18-droid/NestFind/actions/workflows/ci.yml/badge.svg)](https://github.com/hillaryessien18-droid/NestFind/actions/workflows/ci.yml)
+[![Live demo](https://img.shields.io/badge/demo-live-047857)](https://nest-find-alpha.vercel.app/)
+![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=white)
+![Django](https://img.shields.io/badge/Django-6-092E20?logo=django&logoColor=white)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 NestFind is a Nigerian real estate application for discovering homes, contacting hosts, and managing bookings and payments.
 
 ## Overview
@@ -10,6 +16,8 @@ Searching for a home can mean jumping between scattered listings with unclear pr
 
 - Website: [nest-find-alpha.vercel.app](https://nest-find-alpha.vercel.app/)
 - API: [nestfind-backend-ie6m.onrender.com](https://nestfind-backend-ie6m.onrender.com/api/)
+
+> The API runs on Render's free tier and sleeps when idle, so the first request can take 30–60 seconds.
 
 ## Screenshots
 
@@ -117,6 +125,8 @@ Run frontend lint from `frontend/`:
 npm run lint
 ```
 
+GitHub Actions runs the backend checks and tests, plus the frontend lint and production build, on every push and pull request to `main`.
+
 ## Security
 
 The API uses JWT access and refresh tokens for authentication. Protected endpoints enforce role and ownership checks, including host-only listing management. Django and DRF serializers validate request data; password validators, email and phone verification, and password reset flows protect accounts. Production settings enable HTTPS redirects, secure cookies, HSTS, and configured CORS origins. Payment verification runs on the backend, so a browser redirect alone does not confirm a booking. Keep secrets in environment variables and out of the repository.
@@ -127,6 +137,13 @@ The API uses JWT access and refresh tokens for authentication. Protected endpoin
 - Expand map-based search and location filters.
 - Improve listing quality controls and host verification.
 
+## License
+
+Released under the [MIT License](LICENSE).
+
 ## Author
 
-[hillaryessien18-droid](https://github.com/hillaryessien18-droid)
+**Ubong Essien** — Full-stack developer (React · Django · AI), Lagos, Nigeria
+
+- GitHub: [@hillaryessien18-droid](https://github.com/hillaryessien18-droid)
+- Email: hillaryessien18@gmail.com
